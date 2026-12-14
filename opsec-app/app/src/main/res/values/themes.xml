@@ -1,0 +1,8 @@
+<resources>
+    <!-- Compose supplies the real theming; this just needs to be a valid, always-present
+         parent with no action bar. -->
+    <style name="Theme.OpSecMode" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#0B3D2E</item>
+        <item name="android:windowBackground">#FFFBFE</item>
+    </style>
+</resources>
