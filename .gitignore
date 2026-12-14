@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Captured traffic & derived data (can contain sensitive values)
+measurement/data/
+*.mitm
+*.har
+*.flows
+
+# Exodus cache
+measurement/attribution/exodus_trackers.json
+
+# Android
+opsec-app/.gradle/
+opsec-app/build/
+opsec-app/app/build/
+opsec-app/local.properties
+*.apk
+*.keystore
+
+# macOS
+.DS_Store

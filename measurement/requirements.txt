@@ -1,0 +1,4 @@
+mitmproxy>=11.0
+frida-tools>=13.0
+requests>=2.31
+tldextract>=5.1

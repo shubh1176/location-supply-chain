@@ -1,0 +1,7 @@
+# App list schema. Copy to apps.csv and fill in. One row per app.
+# category: rebranded_banned | utility | game | dating | fitness | social | other
+# source: playstore | apkpure | apkmirror | sideload  (where the APK came from)
+# notes: e.g. "formerly XYZ, banned 2020" — used to link rebrands to originals
+package,name,category,source,notes
+com.example.util,Example Utility,utility,playstore,
+com.example.rebrand,Example (rebranded),rebranded_banned,apkpure,formerly OldName banned 2020
